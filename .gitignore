@@ -1,0 +1,52 @@
+# Build
+build/
+out/
+*.exe
+*.lib
+*.dll
+*.pdb
+*.obj
+*.exp
+*.ilk
+*.pdb
+*.idb
+*.tlog/
+*.log
+*.lastbuildstate
+*.unsuccessfulbuild
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+*.vcxproj.user
+*.vcxproj.filters
+*.sln
+*.suo
+*.sdf
+*.opensdf
+x64/
+Release/
+Debug/
+
+# VS
+.vs/
+*.user
+*.suo
+
+# Datasets
+datasets/
+dataset/
+
+# CUDA temp files
+tmpxft_*
+*.cudafe1.cpp
+*.cudafe1.c
+*.cudafe2.cpp
+*.cudafe2.c
+*.fatbin.c
+*.fatbin
+*.cubin
+*.ptx
+*.cuda.cu
+*.cuda.cpp
+*.module_id
+__tmp_
